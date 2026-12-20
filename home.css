@@ -96,10 +96,10 @@
   display: contents;
 }
 .home-image {
-  width: 800px;
-  height: 600px;
+  width: min(100%, 464px);
+  height: auto;
   margin-top: 10%;
-  object-fit: cover;
+  object-fit: contain;
   text-decoration: none;
   box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
 }
@@ -1226,8 +1226,8 @@
     font-weight: 400;
   }
   .home-image {
-    width: 400px;
-    height: 550px;
+    width: min(100%, 400px);
+    height: auto;
     margin-top: 10%;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
   }
